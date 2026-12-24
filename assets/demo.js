@@ -23,7 +23,7 @@
       looping: (a, b) => `Looping ${a} to ${b}`,
       solo_view: "Listen alone", along: "Play along",
       vocals: "Vocals", drums: "Drums", bass: "Bass", guitar: "Guitar", piano: "Piano", other: "Other",
-      all: "Everything", groove: "Groove", karaoke: "Karaoke", trio: "Trio",
+      all: "Full song", groove: "Groove", karaoke: "Karaoke", trio: "Trio",
       free: "Your own mix: mute, solo or turn down each track as you like.",
       noaudio: "This browser cannot play the demo.",
     },
