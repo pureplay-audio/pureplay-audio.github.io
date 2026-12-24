@@ -15,3 +15,10 @@ Para verla en tu PC: `python -m http.server` en esta carpeta y abrir http://loca
 ## Si algún día cambia la dirección
 
 Reemplazar `https://pureplay-audio.github.io/` en los dos `index.html`, `sitemap.xml` y `robots.txt`.
+
+## Cómo se publica
+
+Lo que llega a `main` sale al aire en unos minutos. El botón de descarga baja siempre la última versión de
+[GitHub Releases](https://github.com/pureplay-audio/pureplay-audio/releases), así que el instalador tiene que
+llamarse siempre `PurePlay-Audio-Setup.exe`. Al sacar una versión hay que revisar el número y el peso de la descarga
+en los dos `index.html`.

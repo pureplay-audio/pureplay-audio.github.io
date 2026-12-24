@@ -110,7 +110,6 @@ section > h2 { margin-bottom: clamp(24px, 3vw, 40px); }
 .black p, .black dt, .black li { color: #c4c4c4; }
 .black .cta { background: #fff; color: #000; border-color: #fff; margin-block: 6px 14px; }
 .black .cta:hover { background: #ddd; }
-.black .cta.soon { background: none; color: #fff; }
 dl { margin: 0; }
 dl div { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 16px; padding-block: 12px; border-top: 1px solid #4a4a4a; }
 dt { font-weight: 500; }
