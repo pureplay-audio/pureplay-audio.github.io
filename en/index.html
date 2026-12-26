@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PurePlay Audio: split a song into instruments</title>
+<meta name="description" content="Split a song into vocals, drums, bass and more to listen and practise. Free, for Windows. The song never leaves your computer.">
+<link rel="canonical" href="https://pureplay-audio.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://pureplay-audio.github.io/">
+<link rel="alternate" hreflang="en" href="https://pureplay-audio.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://pureplay-audio.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PurePlay Audio">
+<meta property="og:title" content="PurePlay Audio">
+<meta property="og:description" content="Split a song into instruments to listen and practise.">
+<meta property="og:url" content="https://pureplay-audio.github.io/en/">
+<meta property="og:image" content="https://pureplay-audio.github.io/assets/share.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="#content">PurePlay Audio</a>
+  <nav aria-label="Main">
+    <a href="#practise">How it works</a>
+    <a href="#questions">Questions</a>
+    <a href="#download">Download</a>
+    <a href="../" hreflang="es" lang="es" data-lang-link>Español</a>
+  </nav>
+</header>
+
+<main id="content">
+  <div class="wrap hero">
+    <div>
+      <h1>PurePlay Audio</h1>
+      <p class="lead">Split a song into instruments to listen and practise.</p>
+    </div>
+    <div>
+      <p>Mute your instrument and play along, or leave it on its own to work the song out by ear. It is free, for Windows, and the song never leaves your computer.</p>
+      <p><a class="cta" href="#download">Download for Windows</a></p>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="wrap">
+      <div id="demo"><img src="../assets/ventana-en.png" width="1040" height="760" alt="The PurePlay Audio window with a song split into four tracks: vocals, drums, bass and other."></div>
+      <p class="note">Try it here: this is a smaller version of the window, with a short song written for this page. Its tracks were separate from the start, so it does not show the quality of the split.</p>
+    </div>
+  </div>
+
+  <section id="practise" class="wrap">
+    <h2>From the song to your instrument</h2>
+    <div class="three">
+      <div>
+        <h3>Open a song</h3>
+        <p>Drop a file onto the window. The song is split only once and the tracks are kept.</p>
+      </div>
+      <div>
+        <h3>Choose what to hear</h3>
+        <p>Each profile sets up the mix and comes with a practice tip. You can also mute, solo or turn down any track.</p>
+      </div>
+      <div>
+        <h3>Work on the hard part</h3>
+        <p>Loop a passage and slow it down to half speed at the same pitch. To take it with you, export it as WAV or FLAC.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="grey">
+    <section class="wrap">
+      <h2>Four tracks or six</h2>
+      <div class="split-table">
+        <div>
+          <ul class="stems"><li>Vocals</li><li>Drums</li><li>Bass</li><li>Other</li></ul>
+          <h3>4 tracks</h3>
+          <p>The most accurate split, and the default. Guitar and keys end up together in “Other”.</p>
+        </div>
+        <div>
+          <ul class="stems"><li>Vocals</li><li>Drums</li><li>Bass</li><li>Other</li><li class="exp">Guitar</li><li class="exp">Piano</li></ul>
+          <h3>6 tracks</h3>
+          <p>Adds guitar and piano. It is experimental: parts may be missing and the piano often comes out noisy.</p>
+        </div>
+      </div>
+      <p class="limits">If you play percussion: congas, bongos and claves usually end up in the drums track, all together. PurePlay Audio does not separate them from each other.</p>
+    </section>
+  </div>
+
+  <section class="wrap privacy">
+    <h2>The song stays on your computer</h2>
+    <div>
+      <p>All the processing happens on your machine. There is no account, no subscription and no server receiving your music.</p>
+      <p><strong>The internet is used to download the app and the models, and to tell you about new versions.</strong> The first time you choose 4 or 6 tracks, the app asks permission to download the AI model that splits them: 84 MB for 4 and 55 MB for 6. It is then kept on your computer.</p>
+      <p>When it opens, the app checks GitHub for the latest version number. It sends no data about you or your songs, and you can turn it off in “About”.</p>
+    </div>
+  </section>
+
+  <div class="black" id="download">
+    <section class="wrap download">
+      <div>
+        <h2>Download for Windows</h2>
+        <p><a class="cta" href="https://github.com/pureplay-audio/pureplay-audio/releases/latest/download/PurePlay-Audio-Setup.exe">Download PurePlay Audio</a></p>
+        <p>Version 2.0. The release notes and the file’s SHA-256 checksum are on <a href="https://github.com/pureplay-audio/pureplay-audio/releases/latest">GitHub</a>.</p>
+        <h3>Windows security notice</h3>
+        <p>The installer is not digitally signed yet, so Windows may show a warning when you open it. Check that you downloaded it from github.com/pureplay-audio, then continue as follows:</p>
+        <ol>
+          <li>Select <b>More info</b>.</li>
+          <li>Select <b>Run anyway</b>.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>System requirements</h3>
+        <dl>
+          <div><dt>System</dt><dd>Windows 10 or later, 64-bit</dd></div>
+          <div><dt>Memory</dt><dd>8 GB minimum, 16 GB recommended</dd></div>
+          <div><dt>Graphics card</dt><dd>No dedicated card required</dd></div>
+          <div><dt>Disk space</dt><dd>1 GB free for the app and models, plus about 200 MB per split song</dd></div>
+          <div><dt>Connection</dt><dd>To download the app and the models, and to check for new versions</dd></div>
+          <div><dt>Download</dt><dd>144 MB, plus the model</dd></div>
+          <div><dt>Time</dt><dd>A few minutes per song, depending on its length and the computer</dd></div>
+          <div><dt>Permissions</dt><dd>No administrator rights required</dd></div>
+        </dl>
+      </div>
+    </section>
+  </div>
+
+  <section id="questions" class="wrap">
+    <h2>Questions</h2>
+    <div class="faq">
+      <div>
+        <h3>How much does it cost?</h3>
+        <p>Nothing. The code is open source under the MIT license, on <a href="https://github.com/pureplay-audio/pureplay-audio">GitHub</a>.</p>
+      </div>
+      <div>
+        <h3>Which files does it open?</h3>
+        <p>MP3, WAV, FLAC and OGG. Other formats, such as M4A, need ffmpeg installed.</p>
+      </div>
+      <div>
+        <h3>Is the split perfect?</h3>
+        <p>No. A little of one instrument can bleed into another’s track, and it varies from song to song. It is usually enough for study, but it does not replace a recording’s original tracks.</p>
+      </div>
+      <div>
+        <h3>Can I use the tracks in commercial work?</h3>
+        <p>We advise against it. The splitting is done by Demucs, and its authors have not defined a license for the models. The song also keeps its own rights.</p>
+      </div>
+      <div>
+        <h3>Is there a Mac or Linux version?</h3>
+        <p>For now the installer is for Windows only.</p>
+      </div>
+      <div>
+        <h3>Where do I report a problem or an idea?</h3>
+        <p>Write to <a href="mailto:pureplayaudio@gmail.com">pureplayaudio@gmail.com</a>. It helps to know which song you used and how much memory your PC has. It is optional: you do not need to leave any details to download.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Made by Nico Ludueña. Splitting uses <a href="https://github.com/adefossez/demucs">Demucs</a>, by Alexandre Défossez and Meta.</p>
+  <nav aria-label="Contact and social">
+    <a href="mailto:pureplayaudio@gmail.com">pureplayaudio@gmail.com</a>
+    <a href="https://github.com/pureplay-audio/pureplay-audio">GitHub</a>
+    <a href="https://www.instagram.com/pureplayaudio">Instagram</a>
+    <a href="https://x.com/PureplayApp">X</a>
+  </nav>
+</footer>
+<script src="../assets/demo.js"></script>
+</body>
+</html>
